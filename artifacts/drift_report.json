@@ -1,0 +1,222 @@
+{
+  "generated_at_utc": "2026-12-04T09:50:17.323422+00:00",
+  "records_checked": 114,
+  "thresholds": {
+    "stable": "PSI < 0.10",
+    "warning": "0.10 <= PSI < 0.25",
+    "alert": "PSI >= 0.25"
+  },
+  "overall_status": "warning",
+  "features": [
+    {
+      "feature": "mean radius",
+      "psi": 0.111208,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean texture",
+      "psi": 0.114634,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean perimeter",
+      "psi": 0.151626,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean area",
+      "psi": 0.128757,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean smoothness",
+      "psi": 0.087753,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean compactness",
+      "psi": 0.107169,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean concavity",
+      "psi": 0.06524,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean concave points",
+      "psi": 0.068237,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean symmetry",
+      "psi": 0.047767,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "mean fractal dimension",
+      "psi": 0.134837,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "radius error",
+      "psi": 0.100065,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "texture error",
+      "psi": 0.069232,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "perimeter error",
+      "psi": 0.061584,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "area error",
+      "psi": 0.06802,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "smoothness error",
+      "psi": 0.060546,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "compactness error",
+      "psi": 0.086308,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "concavity error",
+      "psi": 0.16033,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "concave points error",
+      "psi": 0.175457,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "symmetry error",
+      "psi": 0.028341,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "fractal dimension error",
+      "psi": 0.094472,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst radius",
+      "psi": 0.116209,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst texture",
+      "psi": 0.175626,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst perimeter",
+      "psi": 0.148862,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst area",
+      "psi": 0.053946,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst smoothness",
+      "psi": 0.163082,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst compactness",
+      "psi": 0.061005,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst concavity",
+      "psi": 0.060423,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst concave points",
+      "psi": 0.120445,
+      "status": "warning",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst symmetry",
+      "psi": 0.042803,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    },
+    {
+      "feature": "worst fractal dimension",
+      "psi": 0.066286,
+      "status": "stable",
+      "training_missing_rate": 0.0,
+      "current_missing_rate": 0.0
+    }
+  ]
+}
